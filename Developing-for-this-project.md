@@ -49,7 +49,7 @@ As most dependencies are included in the repository, setting up a development en
 
    - bower@1.7.9
    - gulp@3.9.1
-   - typings@0.8.1
+   - typings@0.8.1 (note that I plan to migrate to >=1.0)
 
 3. Clone this repository after `cd`'ing to your desired working directory:
    `git clone git@github.com:PSU-CSAR/django-ebagis-ui.git`
